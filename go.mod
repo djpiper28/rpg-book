@@ -10,7 +10,7 @@ ignore (
 )
 
 require (
-	github.com/charmbracelet/log v1.0.0
+	github.com/charmbracelet/log v1.0.1
 	github.com/disintegration/imaging v1.6.2
 	github.com/google/uuid v1.6.0
 	github.com/improbable-eng/grpc-web v0.15.0
